@@ -1,0 +1,73 @@
+* {
+  box-sizing: border-box;
+}
+
+:root {
+  /* Identidade visual SPS */
+  --sps-primary: #0C0068;
+  --sps-primary-hover: #15008a;
+  --sps-primary-light: #e8e6f2;
+  --sps-accent: #2d20a8;
+  --sps-accent-soft: rgba(12, 0, 104, 0.08);
+}
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  background: #f5f5f5;
+}
+
+.app-page {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 1.5rem;
+}
+
+.form-card {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.app-nav {
+  margin-bottom: 1rem;
+}
+
+/* Botões e links com identidade SPS */
+.btn-sps {
+  background: var(--sps-primary);
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  padding: 0.5rem 1rem;
+  font-size: 0.95rem;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.btn-sps:hover:not(:disabled) {
+  background: var(--sps-primary-hover);
+}
+
+.btn-sps:disabled {
+  opacity: 0.7;
+  cursor: not-allowed;
+}
+
+.link-sps {
+  color: var(--sps-primary);
+  text-decoration: none;
+}
+
+.link-sps:hover {
+  color: var(--sps-primary-hover);
+  text-decoration: underline;
+}
+
+.input-focus-sps:focus {
+  outline: none;
+  border-color: var(--sps-primary);
+  box-shadow: 0 0 0 2px var(--sps-accent-soft);
+}
